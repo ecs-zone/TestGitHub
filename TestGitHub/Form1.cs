@@ -25,5 +25,10 @@ namespace TestGitHub
             //Login
             //Hello
         }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            //Login Process
+        }
     }
 }
